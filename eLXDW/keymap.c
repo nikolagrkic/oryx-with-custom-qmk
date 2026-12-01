@@ -16,8 +16,8 @@ enum custom_keycodes {
 
 
 
-#define DUAL_FUNC_0 LT(7, KC_N)
-#define DUAL_FUNC_1 LT(9, KC_W)
+#define DUAL_FUNC_0 LT(5, KC_F8)
+#define DUAL_FUNC_1 LT(5, KC_V)
 
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
   [0] = LAYOUT_voyager(
