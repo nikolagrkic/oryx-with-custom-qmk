@@ -16,8 +16,8 @@ enum custom_keycodes {
 
 
 
-#define DUAL_FUNC_0 LT(5, KC_F8)
-#define DUAL_FUNC_1 LT(5, KC_V)
+#define DUAL_FUNC_0 LT(9, KC_F19)
+#define DUAL_FUNC_1 LT(5, KC_Y)
 
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
   [0] = LAYOUT_voyager(
@@ -35,7 +35,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
                                                     KC_TRANSPARENT, KC_TRANSPARENT,                                 KC_TRANSPARENT, KC_TRANSPARENT
   ),
   [2] = LAYOUT_voyager(
-    KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT,                                 RGB_MODE_FORWARD,RGB_TOG,        RGB_HUD,        RGB_HUI,        RGB_SPD,        RGB_SPI,        
+    KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, TOGGLE_LAYER_COLOR,                                RGB_MODE_FORWARD,RGB_TOG,        RGB_HUD,        RGB_HUI,        RGB_SPD,        RGB_SPI,        
     KC_TRANSPARENT, LALT(KC_LEFT),  LGUI(KC_LEFT),  RGUI(KC_RIGHT), RALT(KC_RIGHT), KC_TRANSPARENT,                                 KC_MEDIA_PREV_TRACK,DUAL_FUNC_0,    KC_MEDIA_STOP,  KC_MEDIA_NEXT_TRACK,DUAL_FUNC_1,    KC_AUDIO_VOL_UP,
     KC_TRANSPARENT, LCTL(LSFT(KC_TAB)),KC_PGDN,        KC_PAGE_UP,     LCTL(KC_TAB),   KC_TRANSPARENT,                                 KC_LEFT,        KC_DOWN,        KC_UP,          KC_RIGHT,       KC_MS_ACCEL1,   KC_MS_ACCEL2,   
     KC_TRANSPARENT, KC_TRANSPARENT, KC_HOME,        KC_END,         KC_TRANSPARENT, KC_TRANSPARENT,                                 KC_MS_LEFT,     KC_MS_DOWN,     KC_MS_UP,       KC_MS_RIGHT,    KC_TRANSPARENT, KC_TRANSPARENT, 
